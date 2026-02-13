@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cidade Santa</title>
+    <style>
+        body {
+            background-color: #121212;
+            color: #ffffff;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #1e1e1e;
+            padding: 1rem;
+            text-align: center;
+        }
+        nav {
+            margin: 1rem 0;
+        }
+        nav a {
+            color: #00ff00;
+            margin: 0 1rem;
+            text-decoration: none;
+        }
+        section {
+            margin: 2rem;
+            padding: 2rem;
+            border: 1px solid #00ff00;
+            border-radius: 10px;
+        }
+        .whitelist-form {
+            margin: 2rem 0;
+        }
+        .discord-button {
+            background-color: #7289da;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .player-counter {
+            font-size: 2rem;
+            color: #00ff00;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Cidade Santa</h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#regras">Regras</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#como-entrar">Como Entrar</a>
+            <a href="#servidor">Servidor</a>
+        </nav>
+    </header>
+
+    <section id="home">
+        <h2>Bem-vindo ao Cidade Santa</h2>
+        <p>Experimente o melhor do mundo de GTA.</p>
+        <div class="player-counter">Jogadores Online: <span id="playerCount">0</span></div>
+    </section>
+
+    <section id="regras">
+        <h2>Regras</h2>
+        <p>As regras do servidor.</p>
+    </section>
+
+    <section id="sobre">
+        <h2>Sobre</h2>
+        <p>Informações sobre o Cidade Santa.</p>
+    </section>
+
+    <section id="como-entrar">
+        <h2>Como Entrar</h2>
+        <p>Instruções para entrar no servidor.</p>
+    </section>
+
+    <section id="servidor">
+        <h2>Servidor</h2>
+        <p>Dados do servidor.</p>
+    </section>
+
+    <div class="whitelist-form">
+        <h2>Formulário de Whitelist</h2>
+        <form>
+            <label for="username">Nome de Usuário:</label>
+            <input type="text" id="username" name="username">
+            <input type="submit" value="Enviar">
+        </form>
+    </div>
+
+    <div>
+        <a href="https://discord.gg/yourdiscordlink" class="discord-button">Entrar no Discord</a>
+    </div>
+</body>
+</html>
